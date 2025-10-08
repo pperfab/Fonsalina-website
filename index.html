@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Komunikasaun no Negosio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    /* === GLOBAL === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffe6f2, #ffe6ff, #f3e5f5);
+      color: #333;
+      line-height: 1.7;
+    }
+
+    h1, h2 {
+      letter-spacing: 0.5px;
+    }
+
+    /* === HEADER === */
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(90deg, #ff66b3, #ff99cc);
+      color: white;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      border-radius: 0 0 30px 30px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+
+    .student-info {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 15px;
+      padding: 15px 25px;
+      font-size: 0.95em;
+      backdrop-filter: blur(6px);
+    }
+
+    .student-info p {
+      margin: 5px 0;
+    }
+
+    /* === NAVIGATION === */
+    nav {
+      text-align: center;
+      background: white;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      border-bottom: 2px solid #ffcce0;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #ff4da6;
+      margin: 0 12px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #d63384;
+      border-bottom: 2px solid #ff80bf;
+      padding-bottom: 3px;
+    }
+
+    /* === MAIN === */
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      margin-bottom: 40px;
+      border-radius: 20px;
+      padding: 25px 30px;
+      box-shadow: 0 4px 12px rgba(255,105,180,0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(255,105,180,0.25);
+    }
+
+    h2 {
+      color: #ff4da6;
+      border-left: 5px solid #ff80bf;
+      padding-left: 10px;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    p, li {
+      font-size: 16px;
+      color: #444;
+    }
+
+    ul, ol {
+      margin-left: 25px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* === FOOTER === */
+    footer {
+      text-align: center;
+      background: linear-gradient(90deg, #ff66b3, #ff99cc);
+      color: white;
+      padding: 20px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      border-radius: 30px 30px 0 0;
+      box-shadow: 0 -4px 12px rgba(255,105,180,0.2);
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    /* === ANIMATION === */
+    section, header, footer {
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* === RESPONSIVE === */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8em;
+      }
+      section {
+        padding: 20px;
+      }
+      .student-info {
+        font-size: 0.85em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Business Komunikasaun no Negosio</h1>
+    <div class="student-info">
+      <p><strong>Naran:</strong> Fonsalia da Costa Ferreira</p>
+      <p><strong>Departementu:</strong> Accounting</p>
+      <p><strong>Faculdade:</strong> Business of Management</p>
+      <p><strong>NRE:</strong> 2503070110139</p>
+      <p><strong>Turma:</strong> B</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#introduksaun">Introduksaun</a>
+    <a href="#objetivu">Objetivu</a>
+    <a href="#desvantajen">Desvantajen</a>
+    <a href="#vantajen">Vantajen</a>
+    <a href="#rekomendasaun">Rekomendasaun</a>
+    <a href="#konkluzaun">Konkluzaun</a>
+  </nav>
+
+  <main>
+    <section id="introduksaun">
+      <h2>Introduksaun</h2>
+      <p>
+        Business komunikasaun no negosio mak parte importante tebes iha mundu traballu ho relasaun profisionál. 
+        Business komunikasaun hatudu dalan oinsá ema bele troka informasaun, ideia, no mensajen entre kolega servisu, kliente, no partner sira. 
+        Komunikasaun ida ne’e bele akontese husi dalan verbal, non-verbal, eskrítu, ka digital.
+      </p>
+      <p>
+        Negosio mak prosesu interkambia ideia, servisu, ka produtu, ne’ebe envolve komunikasaun klaru atu hetan akordu mútua. 
+        Negosiasaun iha negosio ajuda fó solusaun ba diferensa, halo desizaun justu, no estabelese relasaun diak entre parte sira.
+      </p>
+    </section>
+
+    <section id="objetivu">
+      <h2>Objetivu</h2>
+      <p>
+        Objetivu prinsipal husi business komunikasaun no negosio mak atu ajuda ema ka organizasaun atu komunika klaru, hetan akordu, 
+        no dezenvolve relasaun professional ne’ebe di’ak.
+      </p>
+      <ul>
+        <li>Fó Klaridade Informasaun</li>
+        <li>Facilita Negosiasaun</li>
+        <li>Halo Relasaun Profisionál Forte</li>
+        <li>Solusiona Konflitu</li>
+        <li>Aumenta Efisiénsia no Produtividade</li>
+        <li>Promove Imajen Empresa</li>
+      </ul>
+    </section>
+
+    <section id="desvantajen">
+      <h2>Parte Negativu / Desvantajen</h2>
+      <ul>
+        <li>Mal-entende – Mensajen ka informasaun la klaru bele halo parte sira kompriende sala.</li>
+        <li>Kusta Barak – Uza teknolojia modernu bele gasta osan boot.</li>
+        <li>Tarda Resposta – Komunikasaun eletróniku presiza tempu antes parte seluk responde.</li>
+        <li>Depende Teknolojia – Problema tekniku hanesan internet down bele tauk barak komunikasaun.</li>
+        <li>Falta Relasaun Pessoal – Komunikasaun digital halo ema lakohi interasaun direto.</li>
+        <li>Konflitu Bele Sai Boot – Komunikasaun la’os klaru, konflitu aumenta.</li>
+      </ul>
+    </section>
+
+    <section id="vantajen">
+      <h2>Parte Positivu / Vantajen</h2>
+      <ul>
+        <li>Klaridade Informasaun</li>
+        <li>Aumenta Efisiensia</li>
+        <li>Relasaun Profisional Forte</li>
+        <li>Facilita Negosiasaun</li>
+        <li>Motivasaun no Koleborasaun</li>
+        <li>Promove Imajen Empresa</li>
+        <li>Rezolve Konflitu</li>
+      </ul>
+    </section>
+
+    <section id="rekomendasaun">
+      <h2>Rekomendasaun</h2>
+      <ol>
+        <li>Uza Liafauan Klaru no Diretamente</li>
+        <li>Promove Komunikasaun Abertu</li>
+        <li>Uza Teknolojia Adekuadu</li>
+        <li>Treinamentu Komunikasaun</li>
+        <li>Respeita Diferensa Kultural</li>
+        <li>Harek no Hahalok Atensaun</li>
+        <li>Fó Feedback Regular</li>
+        <li>Dokumenta Informasaun Importante</li>
+      </ol>
+    </section>
+
+    <section id="konkluzaun">
+      <h2>Konkluzaun</h2>
+      <p>
+        Business komunikasaun no negosiu mak chave importante atu sustenta susesu iha nia organizasaun ka empresa. 
+        Komunikasaun diak bele fo klaridade informasaun, ajuda resolve konflitu, aumenta konfiansa, 
+        no halo relasaun profisional sai mais forte.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by Precilio | Computer Science 2024</p>
+  </footer>
+</body>
+</html>
